@@ -1,0 +1,85 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+
+#form {
+  background-color: rgb(35, 50, 65);
+  color: white;
+  padding: 20px;
+  border-radius: 20px;
+  box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+  width: 50%;
+}
+
+input,
+select {
+  margin-bottom: 15px;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  box-sizing: border-box;
+}
+label {
+  margin-bottom: 5px;
+  font-weight: bold;
+  text-align: left;
+}
+hr {
+  border: 1px solid #ffffff;
+  margin-bottom: 20px;
+}
+
+#btn {
+  margin-top: 10px;
+  width: 100px;
+  margin: 0 auto;
+  display: block;
+  background-color: #4caf50;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #45a049;
+}
+
+.checkbox-row {
+  display: flex;
+  gap: 10px;
+}
+
+hr {
+  width: 100%;
+}
+#model {
+  position: fixed;
+  background-color: rgba(0, 0, 0, 0.242);
+  height: 100%;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1;
+}
+#model-content {
+  margin-top: 20px;
+  padding: 20px;
+  border-radius: 20px;
+  background-color: rgba(255, 255, 255, 1);
+  color: Green;
+  font-size: 20px;
+  font-weight: bold;
+  align-items: center;
+}
+
+.disabled{
+  background-color: grey !important;
+  cursor: not-allowed !important;
+}
